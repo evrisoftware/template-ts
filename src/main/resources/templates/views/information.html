@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<th:block th:fragment="extra_head">
+    <link rel="stylesheet" th:href="@{/css/information.css}">
+    <script th:src="@{/js/information.js}" defer></script>
+</th:block>
+<div th:fragment="content">
+    <div class="container mt-5">
+        <h1>Information</h1>
+        <p>This is a template application demonstrating a security and layout strategy.</p>
+        <ul>
+            <li>Spring Boot 4.0.3</li>
+            <li>Spring Security</li>
+            <li>Thymeleaf Layout Strategy</li>
+        </ul>
+    </div>
+</div>
+</html>

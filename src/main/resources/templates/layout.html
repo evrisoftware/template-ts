@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${title != null ? 'Template | ' + title : ''}"></title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { display: flex; flex-direction: column; min-height: 100vh; }
+        main { flex: 1; }
+    </style>
+    <th:block th:insert="~{${view} :: extra_head} ?: ~{}"></th:block>
+</head>
+<body>
+<header th:replace="~{fragments/header :: header}">Header</header>
+<main th:replace="~{${view} :: content}">Page Content</main>
+<footer th:replace="~{fragments/footer :: footer}">Footer</footer>
+<div th:replace="~{fragments/modals :: modals}">Modals</div>
+</body>
+</html>

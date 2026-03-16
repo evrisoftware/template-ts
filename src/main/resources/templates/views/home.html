@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<th:block th:fragment="extra_head">
+    <link rel="stylesheet" th:href="@{/css/home.css}">
+    <script th:src="@{/js/home.js}" defer></script>
+</th:block>
+<div th:fragment="content">
+    <div class="container mt-5">
+        <h1>Welcome</h1>
+        <p>Welcome to our application!</p>
+    </div>
+</div>
+</html>
